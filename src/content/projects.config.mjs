@@ -7,7 +7,7 @@
  * live 填该仓库对应的线上地址（例如挂到 8o.nz 子域的站点）。
  */
 export default {
-  owner: "nagisa-win",
+  owner: "dev-nagisa",
   /** 生成数据里的标识，用于页面与前端缓存 */
   id: "nagisa-public-repos",
   groups: [

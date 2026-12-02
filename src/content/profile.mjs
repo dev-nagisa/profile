@@ -52,7 +52,7 @@ export default {
         label: "[ 公开 / OPEN ]",
         items: [
           { id: "blog", kind: "BLOG · 个人部落格", title: "RyzenX.com", desc: "ryzenx.com", url: "https://ryzenx.com" },
-          { id: "github", kind: "CODE · 开源", title: "GitHub", desc: "nagisa-win", url: "https://github.com/nagisa-win" },
+          { id: "github", kind: "CODE · 开源", title: "GitHub", desc: "dev-nagisa", url: "https://github.com/dev-nagisa" },
         ],
       },
     ],

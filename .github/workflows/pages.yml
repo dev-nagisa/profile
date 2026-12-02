@@ -41,8 +41,8 @@ jobs:
             echo "数据无变化，跳过提交"
             exit 0
           fi
-          git config user.name "nagisa-win"
-          git config user.email "59007326+nagisa-win@users.noreply.github.com"
+          git config user.name "dev-nagisa"
+          git config user.email "59007326+dev-nagisa@users.noreply.github.com"
           git add src/data/projects.json src/data/feed.json
           git commit -m "chore(data): 同步公开仓库数据"
           git push
