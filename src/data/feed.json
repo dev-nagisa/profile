@@ -1,6 +1,14 @@
 {
   "updated": [
     {
+      "repo": "gold-board",
+      "desc": "macOS 桌面浮窗：金价走势、唤醒定时器、触控板震动提醒",
+      "at": "2026-12-17",
+      "url": "https://github.com/dev-nagisa/gold-board",
+      "language": "Swift",
+      "stars": 2
+    },
+    {
       "repo": "openclaw-uninstaller",
       "desc": "把 OpenClaw 从系统里彻底卸干净",
       "at": "2026-12-02",
@@ -71,17 +79,30 @@
       "url": "https://github.com/dev-nagisa/fanzha-skill",
       "language": "Shell",
       "stars": 4
-    },
-    {
-      "repo": "skkill",
-      "desc": "给所有 agent 用的技能管理器，拿 package.json 当版本控制",
-      "at": "2026-12-02",
-      "url": "https://github.com/dev-nagisa/skkill",
-      "language": "TypeScript",
-      "stars": 3
     }
   ],
   "releases": [
+    {
+      "repo": "gold-board",
+      "tag": "v1.0.2",
+      "name": "国内金价 v1.0.2",
+      "url": "https://github.com/dev-nagisa/gold-board/releases/tag/v1.0.2",
+      "at": "2026-11-27"
+    },
+    {
+      "repo": "gold-board",
+      "tag": "v1.0.1",
+      "name": "国内金价 v1.0.1",
+      "url": "https://github.com/dev-nagisa/gold-board/releases/tag/v1.0.1",
+      "at": "2026-11-25"
+    },
+    {
+      "repo": "gold-board",
+      "tag": "v1.0.0",
+      "name": "国内金价 v1.0.0",
+      "url": "https://github.com/dev-nagisa/gold-board/releases/tag/v1.0.0",
+      "at": "2026-11-24"
+    },
     {
       "repo": "better-coloros",
       "tag": "v1.1.0",
