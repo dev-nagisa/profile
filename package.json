@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Cyberpunk 2077 风格个人主页：同一份源码构建公开版与内网版",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=18"
   },

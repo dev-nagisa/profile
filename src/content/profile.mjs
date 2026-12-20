@@ -79,7 +79,7 @@ export default {
     sub: "About me · 任务日志",
     quote: { text: "“你愿意卖一辈子甜水，还是跟我去改变世界？”", note: "我觉得可口可乐和苹果在全世界的影响力是相当的。" },
     entries: [
-      { id: "life", head: "我是一个 **现充**（现实生活很充实的人）", body: "没有什么能够阻挡、我对自由的向往——**除了 💰**。", art: { src: "assets/claude-clever.jpg", alt: "你还能有 Claude 聪明？" } },
+      { id: "life", head: "我是一个 **现充**（现实生活很充实的人）", body: "没有什么能够阻挡、我对自由的向往——**除了 💰**。" },
       { id: "moto", head: "突然爱上了 **摩托车**", body: "我本来对机动车一窍不通；但是自从跨上摩托车、发动机启动的那一刹那，那种汽油混合着空气、在发动机中爆燃产生的声音和震动让我心情愉悦。", chips: ["摩旅座驾 · 春风 450CL-C / 升仕 175V"], art: { src: "assets/wheel-strike.gif", alt: "骑着轮子的动感图标" } },
       { id: "ev", head: "**油改电** 了家人们！", list: ["九号 Mz330 闪骑", "九号机械师 Mmax 2"], art: { src: "assets/cat-ride.gif", alt: "骑电瓶车的小猫" } },
       { id: "game", head: "并不怎么爱玩电子游戏", body: "很久不玩手游了，所以每次同龄人开始聊游戏我都被排除在外。", list: ["但是会玩 **Cyberpunk 2077** / GTA / RDR2 / ETS 等单机 3A 作品，我比较热衷于感受游戏设计师营造的虚拟世界，如同我在过另一个人生。", "最近在品鉴童年美味 Minecraft", "影之刃零越打越瘆人，中式恐怖后背冒冷汗"], art: { src: "assets/maodie-dance.gif", alt: "跳舞的猫鼬们" } },

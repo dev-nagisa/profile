@@ -18,7 +18,6 @@ node_modules/
 
 # Agent 文件
 .deepseek-harness
-.claude
 .codex
 .agent
 
