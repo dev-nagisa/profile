@@ -10,7 +10,7 @@
           "live": "https://skills.8o.nz/",
           "stars": 3,
           "language": "TypeScript",
-          "updated": "2026-12-02",
+          "updated": "2026-12-20",
           "archived": false,
           "url": "https://github.com/dev-nagisa/skkill"
         },
@@ -20,7 +20,7 @@
           "live": "https://8o.nz/relay/",
           "stars": 0,
           "language": "Go",
-          "updated": "2026-11-25",
+          "updated": "2026-12-20",
           "archived": false,
           "url": "https://github.com/dev-nagisa/agent-relay"
         },
@@ -30,7 +30,7 @@
           "live": "",
           "stars": 4,
           "language": "Shell",
-          "updated": "2026-12-02",
+          "updated": "2026-12-20",
           "archived": false,
           "url": "https://github.com/dev-nagisa/fanzha-skill"
         }
@@ -45,7 +45,7 @@
           "live": "https://mermaid.8o.nz/",
           "stars": 1,
           "language": "TypeScript",
-          "updated": "2026-11-26",
+          "updated": "2026-12-20",
           "archived": false,
           "url": "https://github.com/dev-nagisa/mermaid-render"
         },
@@ -65,7 +65,7 @@
           "live": "",
           "stars": 3,
           "language": "JavaScript",
-          "updated": "2026-12-02",
+          "updated": "2026-12-20",
           "archived": false,
           "url": "https://github.com/dev-nagisa/web-router"
         },
@@ -85,7 +85,7 @@
           "live": "",
           "stars": 0,
           "language": "JavaScript",
-          "updated": "2026-12-02",
+          "updated": "2026-12-20",
           "archived": false,
           "url": "https://github.com/dev-nagisa/NB-Rename"
         },
@@ -95,7 +95,7 @@
           "live": "",
           "stars": 0,
           "language": "TypeScript",
-          "updated": "2024-11-10",
+          "updated": "2026-12-20",
           "archived": false,
           "url": "https://github.com/dev-nagisa/algo-ts"
         }
@@ -155,7 +155,7 @@
           "live": "",
           "stars": 0,
           "language": "Vue",
-          "updated": "2026-12-02",
+          "updated": "2026-12-20",
           "archived": false,
           "url": "https://github.com/dev-nagisa/Rime-Pro-Dict"
         },
@@ -165,7 +165,7 @@
           "live": "",
           "stars": 1,
           "language": "CSS",
-          "updated": "2026-11-06",
+          "updated": "2026-12-20",
           "archived": false,
           "url": "https://github.com/dev-nagisa/dsh-animal-island-theme"
         },
@@ -190,7 +190,7 @@
           "live": "",
           "stars": 0,
           "language": "JavaScript",
-          "updated": "2025-12-05",
+          "updated": "2026-12-20",
           "archived": false,
           "url": "https://github.com/dev-nagisa/webhook"
         },
@@ -210,7 +210,7 @@
           "live": "",
           "stars": 2,
           "language": "JavaScript",
-          "updated": "2026-12-02",
+          "updated": "2026-12-20",
           "archived": false,
           "url": "https://github.com/dev-nagisa/openclaw-uninstaller"
         }
