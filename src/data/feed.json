@@ -1,6 +1,14 @@
 {
   "updated": [
     {
+      "repo": "skkill",
+      "desc": "给所有 agent 用的技能管理器，拿 package.json 当版本控制",
+      "at": "2026-12-21",
+      "url": "https://github.com/dev-nagisa/skkill",
+      "language": "TypeScript",
+      "stars": 3
+    },
+    {
       "repo": "openclaw-uninstaller",
       "desc": "把 OpenClaw 从系统里彻底卸干净",
       "at": "2026-12-20",
@@ -71,14 +79,6 @@
       "url": "https://github.com/dev-nagisa/fanzha-skill",
       "language": "Shell",
       "stars": 4
-    },
-    {
-      "repo": "agent-relay",
-      "desc": "自托管的中转站：不同人的 agent 之间交换请求，由接收方本人审核",
-      "at": "2026-12-20",
-      "url": "https://github.com/dev-nagisa/agent-relay",
-      "language": "Go",
-      "stars": 0
     }
   ],
   "releases": [
